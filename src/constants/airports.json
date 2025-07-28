@@ -1,0 +1,794 @@
+[
+  {
+    "iata": "AGX",
+    "ICAO_code": "VOAT",
+    "name": "Agatti Island Airport",
+    "city": "Agatti Island"
+  },
+  {
+    "iata": "AMD",
+    "ICAO_code": "VAAH",
+    "name": "Ahmedabad Airport",
+    "city": "Ahmedabad"
+  },
+  {
+    "iata": "AJL",
+    "ICAO_code": "VEAZ",
+    "name": "Aizawl Airport",
+    "city": "Aizawl"
+  },
+  {
+    "iata": "AKD",
+    "ICAO_code": "VAAK",
+    "name": "Akola Airport",
+    "city": "Akola"
+  },
+  {
+    "iata": "IXV",
+    "ICAO_code": "VEAN",
+    "name": "Along Airport",
+    "city": "Along"
+  },
+  {
+    "iata": "LKO",
+    "ICAO_code": "VILK",
+    "name": "Amausi Airport",
+    "city": "Lucknow"
+  },
+  {
+    "iata": "LUH",
+    "ICAO_code": "VILD",
+    "name": "Amritsar Airport",
+    "city": "Ludhiana"
+  },
+  {
+    "iata": "IXB",
+    "ICAO_code": "VEBD",
+    "name": "Bagdogra Airport",
+    "city": "Bagdogra"
+  },
+  {
+    "iata": "IXE",
+    "ICAO_code": "VOML",
+    "name": "Bajpe Airport",
+    "city": "Mangalore"
+  },
+  {
+    "iata": "IXL",
+    "ICAO_code": "VILH",
+    "name": "Bakula Rimpoche Airport",
+    "city": "Leh"
+  },
+  {
+    "iata": "RGH",
+    "ICAO_code": "VEBG",
+    "name": "Balurghat Airport",
+    "city": "Balurghat"
+  },
+  {
+    "iata": "IXD",
+    "ICAO_code": "VIAL",
+    "name": "Bamrauli Airport",
+    "city": "Allahabad"
+  },
+  {
+    "iata": "SHL",
+    "ICAO_code": "VEBI",
+    "name": "Barapani Airport",
+    "city": "Shillong"
+  },
+  {
+    "iata": "BEK",
+    "ICAO_code": "VOPN",
+    "name": "Bareli Airport",
+    "city": "Bareli"
+  },
+  {
+    "iata": "BEP",
+    "ICAO_code": "VOBI",
+    "name": "Bellary Airport",
+    "city": "Bellary"
+  },
+  {
+    "iata": "BLR",
+    "ICAO_code": "VOBG",
+    "name": "Bengaluru International Airport",
+    "city": "Bangalore"
+  },
+  {
+    "iata": "BUP",
+    "ICAO_code": "VIBT",
+    "name": "Bhatinda Airport",
+    "city": "Bhatinda"
+  },
+  {
+    "iata": "BHU",
+    "ICAO_code": "VABV",
+    "name": "Bhavnagar Airport",
+    "city": "Bhavnagar"
+  },
+  {
+    "iata": "BHO",
+    "ICAO_code": "VABP",
+    "name": "Bhopal Airport",
+    "city": "Bhopal"
+  },
+  {
+    "iata": "BBI",
+    "ICAO_code": "VEBS",
+    "name": "Bhubaneswar Airport",
+    "city": "Bhubaneswar"
+  },
+  {
+    "iata": "BKB",
+    "ICAO_code": "VIBK",
+    "name": "Bikaner Airport",
+    "city": "Bikaner"
+  },
+  {
+    "iata": "PAB",
+    "ICAO_code": "VABI",
+    "name": "Bilaspur Airport",
+    "city": "Bilaspur"
+  },
+  {
+    "iata": "IXR",
+    "ICAO_code": "VERC",
+    "name": "Birsa Munda International Airport",
+    "city": "Ranchi"
+  },
+  {
+    "iata": "GAU",
+    "ICAO_code": "VEGT",
+    "name": "Borjhar Airport",
+    "city": "Guwahati"
+  },
+  {
+    "iata": "CBD",
+    "ICAO_code": "VECX",
+    "name": "Car Nicobar Airport",
+    "city": "Car Nicobar"
+  },
+  {
+    "iata": "IXC",
+    "ICAO_code": "VICG",
+    "name": "Chandigarh Airport",
+    "city": "Chandigarh"
+  },
+  {
+    "iata": "MAA",
+    "ICAO_code": "VOMM",
+    "name": "Chennai International Airport",
+    "city": "Chennai"
+  },
+  {
+    "iata": "BOM",
+    "ICAO_code": "VABB",
+    "name": "Chhatrapati Shivaji International Airport",
+    "city": "Mumbai"
+  },
+  {
+    "iata": "IXU",
+    "ICAO_code": "VAAU",
+    "name": "Chikkalthana Airport",
+    "city": "Aurangabad"
+  },
+  {
+    "iata": "COK",
+    "ICAO_code": "VOCI",
+    "name": "Cochin International Airport",
+    "city": "Kochi"
+  },
+  {
+    "iata": "COH",
+    "ICAO_code": "VECO",
+    "name": "Cooch Behar Airport",
+    "city": "Cooch Behar"
+  },
+  {
+    "iata": "CDP",
+    "ICAO_code": "VOCP",
+    "name": "Cuddapah Airport",
+    "city": "Cuddapah"
+  },
+  {
+    "iata": "UDR",
+    "ICAO_code": "VAUD",
+    "name": "Dabok Airport",
+    "city": "Udaipur"
+  },
+  {
+    "iata": "GOI",
+    "ICAO_code": "VAGO",
+    "name": "Dabolim Airport",
+    "city": "Goa"
+  },
+  {
+    "iata": "NMB",
+    "ICAO_code": "VADN",
+    "name": "Daman Airport",
+    "city": "Daman"
+  },
+  {
+    "iata": "DAE",
+    "ICAO_code": "VEDZ",
+    "name": "Daparizo Airport",
+    "city": "Daparizo"
+  },
+  {
+    "iata": "DAI",
+    "ICAO_code": "",
+    "name": "Darjeeling Airport",
+    "city": "Darjeeling"
+  },
+  {
+    "iata": "DED",
+    "ICAO_code": "VIDN",
+    "name": "Dehra Dun Airport",
+    "city": "Dehra Dun"
+  },
+  {
+    "iata": "DEP",
+    "ICAO_code": "",
+    "name": "Deparizo Airport",
+    "city": "Deparizo"
+  },
+  {
+    "iata": "IDR",
+    "ICAO_code": "VAID",
+    "name": "Devi Ahilyabai Holkar Airport",
+    "city": "Indore"
+  },
+  {
+    "iata": "DBD",
+    "ICAO_code": "VEDB",
+    "name": "Dhanbad Airport",
+    "city": "Dhanbad"
+  },
+  {
+    "iata": "DIB",
+    "ICAO_code": "VEMN",
+    "name": "Dibrugarh Airport",
+    "city": "Dibrugarh"
+  },
+  {
+    "iata": "DMU",
+    "ICAO_code": "VEMR",
+    "name": "Dimapur Airport",
+    "city": "Dimapur"
+  },
+  {
+    "iata": "DIU",
+    "ICAO_code": "VA1P",
+    "name": "Diu Airport",
+    "city": "Diu"
+  },
+  {
+    "iata": "DHM",
+    "ICAO_code": "VIGG",
+    "name": "Gaggal Airport",
+    "city": "Dharamsala"
+  },
+  {
+    "iata": "ISK",
+    "ICAO_code": "VANR",
+    "name": "Gandhinagar Airport",
+    "city": "Nasik"
+  },
+  {
+    "iata": "GAY",
+    "ICAO_code": "VEGY",
+    "name": "Gaya Airport",
+    "city": "Gaya"
+  },
+  {
+    "iata": "GOP",
+    "ICAO_code": "VEGK",
+    "name": "Gorakhpur Airport",
+    "city": "Gorakhpur"
+  },
+  {
+    "iata": "JGA",
+    "ICAO_code": "VAJM",
+    "name": "Govardhanpur Airport",
+    "city": "Jamnagar"
+  },
+  {
+    "iata": "GUX",
+    "ICAO_code": "VAGN",
+    "name": "Guna Airport",
+    "city": "Guna"
+  },
+  {
+    "iata": "GWL",
+    "ICAO_code": "VIGR",
+    "name": "Gwalior Airport",
+    "city": "Gwalior"
+  },
+  {
+    "iata": "HSS",
+    "ICAO_code": "VIHR",
+    "name": "Hissar Airport",
+    "city": "Hissar"
+  },
+  {
+    "iata": "HBX",
+    "ICAO_code": "VAHB",
+    "name": "Hubli Airport",
+    "city": "Hubli"
+  },
+  {
+    "iata": "HYD",
+    "ICAO_code": "VOHY",
+    "name": "Hyderabad International Airport",
+    "city": "Hyderabad"
+  },
+  {
+    "iata": "DEL",
+    "ICAO_code": "VIDP",
+    "name": "Indira Gandhi International Airport",
+    "city": "New Delhi"
+  },
+  {
+    "iata": "JLR",
+    "ICAO_code": "VAJB",
+    "name": "Jabalpur Airport",
+    "city": "Jabalpur"
+  },
+  {
+    "iata": "JGB",
+    "ICAO_code": "",
+    "name": "Jagdalpur Airport",
+    "city": "Jagdalpur"
+  },
+  {
+    "iata": "JSA",
+    "ICAO_code": "VIJR",
+    "name": "Jaisalmer Airport",
+    "city": "Jaisalmer"
+  },
+  {
+    "iata": "PYB",
+    "ICAO_code": "VEJP",
+    "name": "Jeypore Airport",
+    "city": "Jeypore"
+  },
+  {
+    "iata": "JDH",
+    "ICAO_code": "VIJO",
+    "name": "Jodhpur Airport",
+    "city": "Jodhpur"
+  },
+  {
+    "iata": "IXH",
+    "ICAO_code": "VEKR",
+    "name": "Kailashahar Airport",
+    "city": "Kailashahar"
+  },
+  {
+    "iata": "IXQ",
+    "ICAO_code": "VEKM",
+    "name": "Kamalpur Airport",
+    "city": "Kamalpur"
+  },
+  {
+    "iata": "IXY",
+    "ICAO_code": "VAKE",
+    "name": "Kandla Airport",
+    "city": "Kandla"
+  },
+  {
+    "iata": "KNU",
+    "ICAO_code": "VIKA",
+    "name": "Kanpur Airport",
+    "city": "Kanpur"
+  },
+  {
+    "iata": "IXK",
+    "ICAO_code": "VAKS",
+    "name": "Keshod Airport",
+    "city": "Keshod"
+  },
+  {
+    "iata": "HJR",
+    "ICAO_code": "VAKJ",
+    "name": "Khajuraho Airport",
+    "city": "Khajuraho"
+  },
+  {
+    "iata": "AGR",
+    "ICAO_code": "VIAG",
+    "name": "Kheria Airport",
+    "city": "Agra"
+  },
+  {
+    "iata": "IXN",
+    "ICAO_code": "VEKW",
+    "name": "Khowai Airport",
+    "city": "Khowai"
+  },
+  {
+    "iata": "KLH",
+    "ICAO_code": "VAKP",
+    "name": "Kolhapur Airport",
+    "city": "Kolhapur"
+  },
+  {
+    "iata": "KTU",
+    "ICAO_code": "VIKO",
+    "name": "Kota Airport",
+    "city": "Kota"
+  },
+  {
+    "iata": "CCJ",
+    "ICAO_code": "VOCL",
+    "name": "Kozhikode Airport",
+    "city": "Kozhikode"
+  },
+  {
+    "iata": "KUU",
+    "ICAO_code": "VIBR",
+    "name": "Kullu Manali Airport",
+    "city": "Bhuntar Kullu."
+  },
+  {
+    "iata": "IXS",
+    "ICAO_code": "VEKU",
+    "name": "Kumbhirgram Airport",
+    "city": "Silchar"
+  },
+  {
+    "iata": "IXI",
+    "ICAO_code": "VELR",
+    "name": "Lilabari Airport",
+    "city": "Lilabari"
+  },
+  {
+    "iata": "PNQ",
+    "ICAO_code": "VAPO",
+    "name": "Lohegaon Airport",
+    "city": "Pune"
+  },
+  {
+    "iata": "IXM",
+    "ICAO_code": "VOMD",
+    "name": "Madurai Airport",
+    "city": "Madurai"
+  },
+  {
+    "iata": "LDA",
+    "ICAO_code": "VEMH",
+    "name": "Malda Airport",
+    "city": "Malda"
+  },
+  {
+    "iata": "MOH",
+    "ICAO_code": "VEMN",
+    "name": "Mohanbari Airport",
+    "city": "Mohanbari"
+  },
+  {
+    "iata": "IMF",
+    "ICAO_code": "VEIM",
+    "name": "Municipal Airport",
+    "city": "Imphal"
+  },
+  {
+    "iata": "MZA",
+    "ICAO_code": "",
+    "name": "Muzaffarnagar Airport",
+    "city": "Muzaffarnagar"
+  },
+  {
+    "iata": "MZU",
+    "ICAO_code": "VEMZ",
+    "name": "Muzaffarpur Airport",
+    "city": "Muzaffarpur"
+  },
+  {
+    "iata": "MYQ",
+    "ICAO_code": "VOMY",
+    "name": "Mysore Airport",
+    "city": "Mysore"
+  },
+  {
+    "iata": "NDC",
+    "ICAO_code": "VAND",
+    "name": "Nanded Airport",
+    "city": "Nanded"
+  },
+  {
+    "iata": "CCU",
+    "ICAO_code": "VECC",
+    "name": "Netaji Subhash Chandra Bose International Airport",
+    "city": "Kolkata"
+  },
+  {
+    "iata": "NVY",
+    "ICAO_code": "VONV",
+    "name": "Neyveli Airport",
+    "city": "Neyveli"
+  },
+  {
+    "iata": "OMN",
+    "ICAO_code": "",
+    "name": "Osmanabad Airport",
+    "city": "Osmanabad"
+  },
+  {
+    "iata": "PGH",
+    "ICAO_code": "VIPT",
+    "name": "Pantnagar Airport",
+    "city": "Pantnagar"
+  },
+  {
+    "iata": "IXT",
+    "ICAO_code": "VEPG",
+    "name": "Pasighat Airport",
+    "city": "Pasighat"
+  },
+  {
+    "iata": "IXP",
+    "ICAO_code": "VIPK",
+    "name": "Pathankot Airport",
+    "city": "Pathankot"
+  },
+  {
+    "iata": "PAT",
+    "ICAO_code": "VEPT",
+    "name": "Patna Airport",
+    "city": "Patna"
+  },
+  {
+    "iata": "CJB",
+    "ICAO_code": "VOCB",
+    "name": "Peelamedu Airport",
+    "city": "Coimbatore"
+  },
+  {
+    "iata": "PNY",
+    "ICAO_code": "VOPC",
+    "name": "Pondicherry Airport",
+    "city": "Pondicherry"
+  },
+  {
+    "iata": "PBD",
+    "ICAO_code": "VAPR",
+    "name": "Porbandar Airport",
+    "city": "Porbandar"
+  },
+  {
+    "iata": "IXZ",
+    "ICAO_code": "VOPB",
+    "name": "Port Blair Airport",
+    "city": "Port Blair"
+  },
+  {
+    "iata": "PUT",
+    "ICAO_code": "",
+    "name": "Puttaparthi Airport",
+    "city": "Puttaparthi"
+  },
+  {
+    "iata": "RPR",
+    "ICAO_code": "VARP",
+    "name": "Raipur Airport",
+    "city": "Raipur"
+  },
+  {
+    "iata": "ATQ",
+    "ICAO_code": "VIAR",
+    "name": "Raja Sansi Airport",
+    "city": "Amritsar"
+  },
+  {
+    "iata": "RJA",
+    "ICAO_code": "VORY",
+    "name": "Rajahmundry Airport",
+    "city": "Rajahmundry"
+  },
+  {
+    "iata": "RAJ",
+    "ICAO_code": "VARK",
+    "name": "Rajkot Airport",
+    "city": "Rajkot"
+  },
+  {
+    "iata": "RJI",
+    "ICAO_code": "",
+    "name": "Rajouri Airport",
+    "city": "Rajouri"
+  },
+  {
+    "iata": "RMD",
+    "ICAO_code": "",
+    "name": "Ramagundam Airport",
+    "city": "Ramagundam"
+  },
+  {
+    "iata": "RTC",
+    "ICAO_code": "VARG",
+    "name": "Ratnagiri Airport",
+    "city": "Ratnagiri"
+  },
+  {
+    "iata": "REW",
+    "ICAO_code": "",
+    "name": "Rewa Airport",
+    "city": "Rewa"
+  },
+  {
+    "iata": "RRK",
+    "ICAO_code": "VERK",
+    "name": "Rourkela Airport",
+    "city": "Rourkela"
+  },
+  {
+    "iata": "JRH",
+    "ICAO_code": "VEJT",
+    "name": "Rowriah Airport",
+    "city": "Jorhat"
+  },
+  {
+    "iata": "BHJ",
+    "ICAO_code": "VABJ",
+    "name": "Rudra Mata Airport",
+    "city": "Bhuj"
+  },
+  {
+    "iata": "RUP",
+    "ICAO_code": "VERU",
+    "name": "Rupsi Airport",
+    "city": "Rupsi"
+  },
+  {
+    "iata": "SXV",
+    "ICAO_code": "VOSM",
+    "name": "Salem Airport",
+    "city": "Salem"
+  },
+  {
+    "iata": "TEZ",
+    "ICAO_code": "VETZ",
+    "name": "Salonibari Airport",
+    "city": "Tezpur"
+  },
+  {
+    "iata": "IXG",
+    "ICAO_code": "VABM",
+    "name": "Sambre Airport",
+    "city": "Belgaum"
+  },
+  {
+    "iata": "JAI",
+    "ICAO_code": "VIJP",
+    "name": "Sanganeer Airport",
+    "city": "Jaipur"
+  },
+  {
+    "iata": "TNI",
+    "ICAO_code": "VIST",
+    "name": "Satna Airport",
+    "city": "Satna"
+  },
+  {
+    "iata": "IXJ",
+    "ICAO_code": "VIJU",
+    "name": "Satwari Airport",
+    "city": "Jammu"
+  },
+  {
+    "iata": "SSE",
+    "ICAO_code": "VASL",
+    "name": "Sholapur Airport",
+    "city": "Sholapur"
+  },
+  {
+    "iata": "SLV",
+    "ICAO_code": "VISM",
+    "name": "Simla Airport",
+    "city": "Simla"
+  },
+  {
+    "iata": "IXA",
+    "ICAO_code": "VEAT",
+    "name": "Singerbhil Airport",
+    "city": "Agartala"
+  },
+  {
+    "iata": "IXW",
+    "ICAO_code": "VEJS",
+    "name": "Sonari Airport",
+    "city": "Jamshedpur"
+  },
+  {
+    "iata": "NAG",
+    "ICAO_code": "VANP",
+    "name": "Sonegaon Airport",
+    "city": "Nagpur"
+  },
+  {
+    "iata": "SXR",
+    "ICAO_code": "VISR",
+    "name": "Srinagar Airport",
+    "city": "Srinagar"
+  },
+  {
+    "iata": "STV",
+    "ICAO_code": "VASU",
+    "name": "Surat Airport",
+    "city": "Surat"
+  },
+  {
+    "iata": "TEI",
+    "ICAO_code": "VETJ",
+    "name": "Tezu Airport",
+    "city": "Tezu"
+  },
+  {
+    "iata": "TJV",
+    "ICAO_code": "VOTJ",
+    "name": "Thanjavur Airport",
+    "city": "Thanjavur"
+  },
+  {
+    "iata": "TRV",
+    "ICAO_code": "VOTV",
+    "name": "Thiruvananthapuram International Airport",
+    "city": "Trivandrum"
+  },
+  {
+    "iata": "TIR",
+    "ICAO_code": "VOTP",
+    "name": "Tirupati Airport",
+    "city": "Tirupati"
+  },
+  {
+    "iata": "TRZ",
+    "ICAO_code": "VOTR",
+    "name": "Trichy Airport",
+    "city": "Trichy"
+  },
+  {
+    "iata": "TCR",
+    "ICAO_code": "",
+    "name": "Tuticorin Airport",
+    "city": "Tuticorin"
+  },
+  {
+    "iata": "BDQ",
+    "ICAO_code": "VABO",
+    "name": "Vadodara Airport",
+    "city": "Vadodara"
+  },
+  {
+    "iata": "VNS",
+    "ICAO_code": "VIBN",
+    "name": "Varanasi Airport",
+    "city": "Varanasi"
+  },
+  {
+    "iata": "VGA",
+    "ICAO_code": "VOBZ",
+    "name": "Vijayawada Airport",
+    "city": "Vijayawada"
+  },
+  {
+    "iata": "VTZ",
+    "ICAO_code": "VEVZ",
+    "name": "Vishakhapatnam Airport",
+    "city": "Vishakhapatnam"
+  },
+  {
+    "iata": "WGC",
+    "ICAO_code": "VOWA",
+    "name": "Warangal Airport",
+    "city": "Warangal"
+  },
+  {
+    "iata": "ZER",
+    "ICAO_code": "VEZO",
+    "name": "Zero Airport",
+    "city": "Zero"
+  }
+]
