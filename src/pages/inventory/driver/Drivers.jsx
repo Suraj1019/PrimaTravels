@@ -48,25 +48,25 @@ const Drivers = () => {
   const [query, setQuery] = useState("");
   const [fetching, setFetching] = useState(false);
   const [error, setError] = useState();
-   const [itemsPerPage, setItemsPerPage] = useState(10);
+  const [itemsPerPage, setItemsPerPage] = useState(10);
   const standardOptions = [10, 20];
-  
+
   const perPageOptions = (() => {
     // If no data yet, show all standard options
     if (data.length === 0) return standardOptions;
-  
+
     // If items.length less than smallest standard option
     if (data.length < standardOptions[0]) return [data.length];
-  
+
     // Otherwise, show all options <= items.length
     const filtered = standardOptions.filter((num) => num <= data.length);
-  
+
     // If current itemsPerPage is greater than items.length and not in filtered, add it
     if (itemsPerPage > data.length && !filtered.includes(itemsPerPage)) {
       filtered.push(itemsPerPage);
       filtered.sort((a, b) => a - b);
     }
-  
+
     return filtered;
   })();
 
@@ -238,10 +238,11 @@ const Drivers = () => {
                 <Icon as={FaSackDollar} boxSize={6} color={"#FFBB38"} />
               </Box>
               <Flex flexDirection={"column"} alignItems={"flex-start"}>
-                <Text fontSize="16px" color="#718EBF">Drivers On Duty</Text>
-                <Text fontSize="25px" >{data?.onDutyDrivers || 0}</Text>
+                <Text fontSize="16px" color="#718EBF">
+                  Drivers On Duty
+                </Text>
+                <Text fontSize="25px">{data?.onDutyDrivers || 0}</Text>
               </Flex>
-
             </Box>
           </GridItem>
           <GridItem key="IdleDrivers">
@@ -275,10 +276,11 @@ const Drivers = () => {
                 <Icon as={FaHandHoldingUsd} boxSize={6} color={"#396AFF"} />
               </Box>
               <Flex flexDirection={"column"} alignItems={"flex-start"}>
-                <Text fontSize="16px" color="#718EBF">Idle Drivers</Text>
-                <Text fontSize="25px" >{data?.idleDrivers || 0}</Text>
+                <Text fontSize="16px" color="#718EBF">
+                  Idle Drivers
+                </Text>
+                <Text fontSize="25px">{data?.idleDrivers || 0}</Text>
               </Flex>
-
             </Box>
           </GridItem>
           <GridItem key="MyDrivers">
@@ -312,10 +314,11 @@ const Drivers = () => {
                 <Icon as={FaFileInvoiceDollar} boxSize={6} color={"#FF82AC"} />
               </Box>
               <Flex flexDirection={"column"} alignItems={"flex-start"}>
-                <Text fontSize="16px" color="#718EBF">My Drivers</Text>
-                <Text fontSize="25px" >{totalDrivers || 0}</Text>
+                <Text fontSize="16px" color="#718EBF">
+                  My Drivers
+                </Text>
+                <Text fontSize="25px">{totalDrivers || 0}</Text>
               </Flex>
-
             </Box>
           </GridItem>
         </Grid>
@@ -328,7 +331,7 @@ const Drivers = () => {
         <Heading fontSize={"xl"} py={1} color={"#333B69"}>
           Driver List
         </Heading>
-        <Flex w="100%" maxW="600px" gap={3} justifyContent={"flex-end"} >
+        <Flex w="100%" maxW="600px" gap={3} justifyContent={"flex-end"}>
           <Flex
             gap={0}
             alignItems="center"
@@ -391,7 +394,7 @@ const Drivers = () => {
             cursor="pointer"
           >
             <ImFilter color="#718EBF" fontSize="1rem" />
-            <Text fontSize="sm" color="#718EBF" >
+            <Text fontSize="sm" color="#718EBF">
               Filter
             </Text>
           </Flex>
@@ -409,7 +412,7 @@ const Drivers = () => {
             borderRadius="full"
             cursor="pointer"
           >
-            <TbSettings color="#718EBF" fontSize='1.3rem' />
+            <TbSettings color="#718EBF" fontSize="1.3rem" />
           </Flex>
         </Flex>
       </Flex>
@@ -459,7 +462,13 @@ const Drivers = () => {
                       >
                         Edit
                       </MenuItem>
-                      {/* <MenuItem>Delete</MenuItem> */}
+                      <MenuItem
+                        as={Link}
+                        to={`/inventory/driver/view/${item.id}`}
+                        borderRadius={0}
+                      >
+                        View
+                      </MenuItem>
                     </MenuList>
                   </Menu>
                 </Td>
@@ -469,7 +478,9 @@ const Drivers = () => {
         </Table>
         <Flex justifyContent="space-between" alignItems="center" mt={4} gap={2}>
           <Flex align="center" gap={4} wrap="wrap" justify="center" mt={4}>
-            <Text fontSize="sm" color={"#8B909A"}>Showing:</Text>
+            <Text fontSize="sm" color={"#8B909A"}>
+              Showing:
+            </Text>
             <Select
               size="sm"
               width="fit-content"
@@ -485,10 +496,17 @@ const Drivers = () => {
                 </option>
               ))}
             </Select>
-            <Text fontSize="sm" color={"#8B909A"}> of {data.length}</Text>
+            <Text fontSize="sm" color={"#8B909A"}>
+              {" "}
+              of {data.length}
+            </Text>
           </Flex>
           <Flex alignItems="center" mt={4} gap={2}>
-            <Button size="sm" onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))} isDisabled={currentPage === 1}>
+            <Button
+              size="sm"
+              onClick={() => setCurrentPage((prev) => Math.max(prev - 1, 1))}
+              isDisabled={currentPage === 1}
+            >
               <GoChevronLeft />
             </Button>
             {(() => {
@@ -519,13 +537,21 @@ const Drivers = () => {
                     bgColor={i === currentPage ? "#0F60FF" : "#F1F2F6"}
                     onClick={() => setCurrentPage(i)}
                   >
-                    <Text color={i === currentPage ? "#FFFFFF" : "#8B909A"}>{i}</Text>
+                    <Text color={i === currentPage ? "#FFFFFF" : "#8B909A"}>
+                      {i}
+                    </Text>
                   </Button>
                 );
               }
               return pagesToShow;
             })()}
-            <Button size="sm" onClick={() => setCurrentPage((prev) => Math.min(prev + 1, totalPages))} isDisabled={currentPage === totalPages}>
+            <Button
+              size="sm"
+              onClick={() =>
+                setCurrentPage((prev) => Math.min(prev + 1, totalPages))
+              }
+              isDisabled={currentPage === totalPages}
+            >
               <GoChevronRight />
             </Button>
           </Flex>

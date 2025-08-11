@@ -36,6 +36,9 @@ import EditFleet from "../pages/inventory/fleet/EditFleet";
 import PendingDriverList from "../pages/management/pending-requests/drivers/PendingList";
 import PendingFleetList from "../pages/management/pending-requests/fleets/PendingList";
 import PendingVendorList from "../pages/management/pending-requests/vendors/PendingList";
+import View from "../pages/inventory/fleet/ViewFleet";
+import ViewDriver from "../pages/inventory/driver/ViewDriver";
+import ViewVendor from "../pages/inventory/vendor/ViewVendor";
 
 const RouteSegmentProvider = () => {
   return (
@@ -60,13 +63,16 @@ const RouteSegmentProvider = () => {
         <Route path="/management/vehicles/edit/:id" element={<EditVehicle />} />
         <Route path="/inventory/fleet" element={<Fleets />} />
         <Route path="/inventory/fleet/add" element={<AddFleet />} />
+        <Route path="/inventory/fleet/view/:id" element={<View />} />
         <Route path="/inventory/fleet/edit/:id" element={<EditFleet />} />
         <Route path="/inventory/driver" element={<Drivers />} />
         <Route path="/inventory/driver/add" element={<AddDriver />} />
         <Route path="/inventory/driver/edit/:id" element={<EditDriver />} />
+        <Route path="/inventory/driver/view/:id" element={<ViewDriver />} />
         <Route path="/inventory/vendor" element={<Vendors />} />
         <Route path="/inventory/vendor/add" element={<AddVendor />} />
         <Route path="/inventory/vendor/edit/:id" element={<EditVendor />} />
+        <Route path="/inventory/vendor/view/:id" element={<ViewVendor />} />
         <Route path="/management/taxes" element={<ViewTaxes />} />
         <Route path="/management/custom-booking" element={<CustomBooking />} />
 
