@@ -64,12 +64,7 @@ const Management = () => {
 
   return (
     <Box px={4} py={6}>
-      <BreadCrumbMaker
-        items={[
-          { link: "/", title: "Dashboard" },
-          { link: "/management", title: "Management", on: true },
-        ]}
-      />
+      <BreadCrumbMaker items={[{ link: "/management", title: "Management" }]} />
       <Grid
         templateColumns={{
           base: "repeat(1, 1fr)",
@@ -96,19 +91,19 @@ const Management = () => {
                 gap={2}
                 borderRadius="3xl"
               >
-              <Box
-                bg={card.bgColor}
-                w={18}
-                h={18}
-                p={30}
-                mx={4}
-                // mb={4}
-                display="flex"
-                alignItems="center"
-                justifyContent="center"
-                borderRadius="full"
+                <Box
+                  bg={card.bgColor}
+                  w={18}
+                  h={18}
+                  p={30}
+                  mx={4}
+                  // mb={4}
+                  display="flex"
+                  alignItems="center"
+                  justifyContent="center"
+                  borderRadius="full"
                 >
-                  <Icon as={card.icon} boxSize={6} color={card.color}  />
+                  <Icon as={card.icon} boxSize={6} color={card.color} />
                 </Box>
                 <Text fontSize="16px" fontWeight="semibold" color="gray.500">
                   {card.title}

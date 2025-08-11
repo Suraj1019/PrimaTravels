@@ -44,7 +44,7 @@ const menu = [
       {
         label: "Vendor",
         path: "/inventory/vendor",
-      }
+      },
     ],
   },
   {
@@ -63,7 +63,20 @@ const menu = [
     heading: "Management",
     icon: () => <MdManageAccounts />,
     rootPath: "/management",
-    submenu: [],
+    submenu: [
+      {
+        label: "Dashboard",
+        path: "/management",
+      },
+      {
+        label: "Approved",
+        path: "/management/approved",
+      },
+      {
+        label: "Pending",
+        path: "/management/pending",
+      },
+    ],
   },
   {
     heading: "Settings",

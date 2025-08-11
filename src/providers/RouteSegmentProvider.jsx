@@ -36,6 +36,8 @@ import EditFleet from "../pages/inventory/fleet/EditFleet";
 import PendingDriverList from "../pages/management/pending-requests/drivers/PendingList";
 import PendingFleetList from "../pages/management/pending-requests/fleets/PendingList";
 import PendingVendorList from "../pages/management/pending-requests/vendors/PendingList";
+import Pending from "../pages/management/pending/pending";
+import Approved from "../pages/management/approved/approved";
 
 const RouteSegmentProvider = () => {
   return (
@@ -69,6 +71,8 @@ const RouteSegmentProvider = () => {
         <Route path="/inventory/vendor/edit/:id" element={<EditVendor />} />
         <Route path="/management/taxes" element={<ViewTaxes />} />
         <Route path="/management/custom-booking" element={<CustomBooking />} />
+        <Route path="/management/pending" element={<Pending />} />
+        <Route path="/management/approved" element={<Approved />} />
 
         <Route
           path="/management/pending-requests"
